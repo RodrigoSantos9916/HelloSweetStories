@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello Sweet | Presentes Personalizados em Fortaleza</title>
+  <meta name="description" content="Hello Sweet: canecas personalizadas, cestas e presentes personalizados com entrega em Fortaleza e região metropolitana." />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="top-alert">
+    Entregas em Fortaleza e região metropolitana · Pedidos personalizados pelo WhatsApp
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Hello Sweet">
+      <img src="assets/logo.png" alt="Logo Hello Sweet" />
+      <div>
+        <strong>Hello Sweet</strong>
+        <span>Criando doces memórias</span>
+      </div>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Navegação principal">
+      <a href="#produtos">Produtos</a>
+      <a href="#personalizacao">Personalização</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="cart-button" id="openCartBtn" type="button">
+        Carrinho <span id="cartCount">0</span>
+      </button>
+      <button class="mobile-menu-button" id="mobileMenuBtn" type="button" aria-controls="mobileNav" aria-expanded="false">
+        Menu
+      </button>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Menu mobile">
+      <a href="#produtos">Produtos</a>
+      <a href="#personalizacao">Personalização</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero section">
+      <div class="hero-content">
+        <span class="pill">Loja de presentes e personalizados</span>
+        <h1>Presentes delicados, personalizados e prontos para encantar.</h1>
+        <p>
+          Monte pedidos de canecas, cestas e produtos personalizados. O cliente escolhe o produto,
+          envia os detalhes da personalização e finaliza tudo pelo WhatsApp da Hello Sweet.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#produtos" class="btn primary">Ver catálogo</a>
+          <a href="#personalizacao" class="btn secondary">Como funciona</a>
+        </div>
+
+        <div class="hero-highlights">
+          <div><strong>01</strong><span>Escolha o produto</span></div>
+          <div><strong>02</strong><span>Personalize os detalhes</span></div>
+          <div><strong>03</strong><span>Envie pelo WhatsApp</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="Identidade visual Hello Sweet">
+        <img src="assets/logo.png" alt="Hello Sweet" />
+        <div class="hero-card-info">
+          <span>Canecas · Cestas · Personalizados</span>
+          <strong>Feito sob encomenda</strong>
+        </div>
+      </div>
+    </section>
+    <section id="produtos" class="section products-section">
+      <div class="section-title">
+        <h2>Catálogo Hello Sweet</h2>
+      </div>
+
+      <div class="filters">
+        <label class="search-box">
+          <span>Buscar produto</span>
+          <input id="searchInput" type="search" placeholder="Ex.: caneca, cesta, aniversário" />
+        </label>
+
+        <label class="search-box">
+          <span>Categoria</span>
+          <select id="categoryFilter">
+            <option value="todos">Todas as categorias</option>
+          </select>
+        </label>
+
+        <label class="search-box">
+          <span>Ordenar por</span>
+          <select id="sortFilter">
+            <option value="destaque">Destaques</option>
+            <option value="menor-preco">Menor preço</option>
+            <option value="maior-preco">Maior preço</option>
+            <option value="nome">Nome</option>
+          </select>
+        </label>
+      </div>
+
+      <p id="statusMessage" class="status-message">Carregando produtos...</p>
+      <div id="productsGrid" class="products-grid"></div>
+    </section>
+
+    <section id="personalizacao" class="section info-split">
+      <div>
+        <span class="pill">Personalização</span>
+        <h2>Venda produtos personalizados sem complicar o checkout.</h2>
+        <p>
+          Nos produtos marcados como personalizáveis, o cliente pode informar nome, frase,
+          observações, escolher um modelo pronto e selecionar uma imagem para enviar depois no WhatsApp.
+        </p>
+        <p class="warning">
+          Observação: o WhatsApp não permite anexar arquivos automaticamente por link.
+          O site registra o nome do arquivo escolhido e orienta o cliente a enviar a imagem na conversa.
+        </p>
+      </div>
+      <div class="steps-box">
+        <div><strong>1</strong><span>Produto selecionado</span></div>
+        <div><strong>2</strong><span>Detalhes da personalização</span></div>
+        <div><strong>3</strong><span>Carrinho revisado</span></div>
+        <div><strong>4</strong><span>Pedido enviado pelo WhatsApp</span></div>
+      </div>
+    </section>
+
+    <section id="contato" class="section contact-section">
+      <div class="contact-card">
+        <span class="pill">Contato</span>
+        <h2>Precisa montar um presente especial?</h2>
+        <p>Fale com a Hello Sweet e receba ajuda para escolher o melhor produto.</p>
+        <button id="quickWhatsappBtn" class="btn primary" type="button">Chamar no WhatsApp</button>
+      </div>
+    </section>
+  </main>
+
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <strong>Seu carrinho</strong>
+        <span>Revise os itens antes de enviar</span>
+      </div>
+      <button id="closeCartBtn" class="icon-button" type="button" aria-label="Fechar carrinho">×</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <form id="checkoutForm" class="checkout-form">
+      <h3>Dados do pedido</h3>
+      <label>Nome
+        <input name="cliente" required placeholder="Seu nome completo" />
+      </label>
+      <label>WhatsApp
+        <input name="telefone" placeholder="(85) 99999-9999" />
+      </label>
+      <label>Bairro
+        <input name="bairro" placeholder="Ex.: Messejana, Aldeota" />
+      </label>
+      <label>Cidade
+        <input name="cidade" placeholder="Fortaleza, Caucaia" value="Fortaleza" />
+      </label>
+      <label>Data desejada
+        <input name="data" type="date" />
+      </label>
+      <label>Observação geral
+        <textarea name="observacao" placeholder="Horário de entrega, ponto de referência ou detalhes do presente"></textarea>
+      </label>
+
+      <div class="cart-total">
+        <span>Total estimado</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+
+      <button class="btn primary full" type="submit">Enviar pedido pelo WhatsApp</button>
+    </form>
+  </aside>
+
+  <div id="overlay" class="overlay"></div>
+
+  <dialog id="productModal" class="product-modal">
+    <button id="closeModalBtn" class="icon-button close-modal" type="button" aria-label="Fechar">×</button>
+    <div id="modalContent"></div>
+  </dialog>
+
+  <a class="whatsapp-float" id="floatingWhatsappBtn" href="#" aria-label="WhatsApp Hello Sweet">WhatsApp</a>
+
+  <script src="app.js"></script>
+</body>
+</html>
