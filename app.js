@@ -1,6 +1,6 @@
 const CONFIG = {
   // Troque pelo WhatsApp da loja com DDI + DDD + número. Exemplo: 5585999999999
-  whatsappNumber: "5585998016115",
+  whatsappNumber: "5585994014398",
 
   // Cole aqui o link público CSV do Google Sheets.
   // Aceita também o link normal da planilha /edit?gid=0, desde que ela esteja pública ou publicada na web.
